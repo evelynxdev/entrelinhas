@@ -1,0 +1,110 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrelinhas</title>
+
+    <link rel="stylesheet" href="style/estilo.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    
+<header>
+
+    <div class="logo">
+        <img src="assets/images/png/1167a154-ec6c-432a-ac60-e16094e3f822.png" alt="Logo Entrelinhas">
+
+        <div>
+            <h1>Entrelinhas.</h1>
+            <p>Cada livro, uma nova conexão.</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#index.php">Início</a>
+        <a href="#livros.php">Livros</a>
+        <a href="#avaliacoes.php">Avaliações</a>
+        <a href="#perfil.php">Meu perfil</a>
+    </nav>
+
+</header>
+
+    <!-- APRESENTAÇÃO -->
+    <section class="inicio">
+        <h2>Bem-vindo ao Entrelinhas!</h2>
+
+        <p>
+            Descubra novos livros, compartilhe suas opiniões
+            e encontre sua próxima história favorita.
+        </p>
+
+        <!-- FORMULÁRIO DE PESQUISA -->
+       <form action="livros.php" method="GET">
+    <input
+        type="text"
+        name="busca"
+        placeholder="Pesquise um livro..."
+    >
+
+    <button type="submit">Pesquisar</button>
+</form>
+    </section>
+
+    <!-- LIVROS EM DESTAQUE -->
+    <section class="livros">
+        <h2>Livros em destaque</h2>
+
+        <div class="container-livros">
+
+            <div class="livro">
+                <img src="assets/images/png/images.jpg" alt="Capa do livro">
+                <h3>A culpa é das estrelas</h3>
+                <p>John Green</p>
+            </div>
+
+            <div class="livro">
+                <img src="assets/images/png/images (1).jpg" alt="Capa do livro">
+                <h3>A Razão do Amor</h3>
+                <p>Ali Hazelwood</p>
+            </div>
+
+            <div class="livro">
+                <img src="assets/images/png/harry.jpg" alt="Capa do livro">
+                <h3>Harry Potter e a Pedra Filosofal</h3>
+                <p>J. K. Rowling</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ÚLTIMAS AVALIAÇÕES -->
+    <section class="avaliacoes">
+        <h2>Últimas avaliações</h2>
+
+        <div class="comentario">
+            <h3>A culpa é das estrelas</h3>
+            <p>★★★★★</p>
+            <p>Uma história emocionante e cheia de sentimentos!</p>
+        </div>
+
+        <div class="comentario">
+            <h3>O Pequeno Príncipe</h3>
+            <p>★★★★☆</p>
+            <p>Um livro simples, mas com grandes ensinamentos.</p>
+        </div>
+
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>Entrelinhas © 2026 - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
